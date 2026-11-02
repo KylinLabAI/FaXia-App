@@ -2,7 +2,7 @@
 
 [中文介绍](README.zh.md)
 
-![FaXia Logo](https://gitee.com/KylinLab/Faxia-App/raw/master/resources/logo_256.png)
+![FaXia Logo](https://gitee.com/KylinLab/FaXia-App/raw/master/resources/logo_256.png)
 
 One creation, multi-platform publishing. FaXia supports publishing Markdown content to 11+ platforms including GitHub Pages, WeChat Official Account, Zhihu, Juejin, Toutiao, Weibo, Reddit, X/Twitter, Medium, Facebook, and LinkedIn.
 
