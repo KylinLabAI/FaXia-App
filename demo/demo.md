@@ -1,4 +1,4 @@
-﻿# FaXia Demo Walkthrough
+﻿﻿# FaXia Demo Walkthrough
 
 [中文介绍](demo.zh.md)
 
@@ -11,7 +11,7 @@
 ![App Overview](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-publish.png)
 
 - Unified interface for managing all your content publishing needs
-- Nine main tabs: Publish, Published, Comments, Compose, Blogs, Skills, Settings, Account, and About (plus a Feedback button)
+- Six main tabs: Compose, Blogs, Comments, Settings, Account, and About (plus a Feedback button)
 - Support for GitHub Pages, WeChat Official Account, Zhihu, Juejin, Toutiao, Weibo, Reddit, X/Twitter, Medium, Facebook, and LinkedIn
 
 ## Core Value
@@ -66,7 +66,7 @@ Choose a single file or a multi-platform directory, then tick the target platfor
 
 ![Publish](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-publish.png)
 
-- Toggle between **Single File** and **Directory (Multi-Platform)** modes
+- Use **Publish file…** for a single file, or **Publish folder…** / **Import folder…** for a whole blog directory
 - Pick the Markdown file to publish
 - Select target platforms from the checklist (Pages, Toutiao, WeChat, Zhihu, Juejin, Weibo, and more)
 - Automatic image upload and URL replacement per platform
@@ -79,7 +79,7 @@ Watch each platform publish concurrently with live status:
 
 - Each platform processes independently with a "Working…" indicator
 - One platform failure does not affect the others
-- Use **Dry Run** to preview, then **Publishing…** to execute
+- Use **Dry run (no public post)** to preview, then **Publish → Confirm publish** to execute
 
 **Publish Results**
 
@@ -150,8 +150,8 @@ Manage LianXia integration and sign-in:
 ![Account](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-account.png)
 
 - View integration, app, device, and sign-in status
-- **Check for updates**
-- Sign in with GitHub or WeChat
+- Sign in with a password, GitHub, or WeChat
+- The About tab shows the version and **Check for updates** (in-app download and install)
 
 ---
 
@@ -204,7 +204,7 @@ Manage LianXia integration and sign-in:
 ### Constraints
 
 - Platform API rate limits may affect publishing speed
-- Some platforms require Playwright mode which needs Chromium installation
+- Some platforms use Playwright mode — the desktop app bundles its own Chromium (only CLI/source setups need `npx playwright install chromium`)
 - WeChat access tokens expire every 2 hours (auto-refreshed by the tool)
 - Platform UI changes may require adapter updates
 
@@ -241,7 +241,7 @@ Manage LianXia integration and sign-in:
 4. **Configure Credentials** — Go to Settings tab and configure credentials for each platform
 5. **Prepare Content** — Write your article in Markdown format
 6. **Publish** — Select your file and choose target platforms, then click publish
-7. **Monitor** — Check Published tab for status and Comments tab for feedback
+7. **Monitor** — Check the Blogs → Published Posts sub-tab for status and the Comments tab for feedback
 
 ---
 

@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "I Built a Free Tool That Publishes Your Writing to 11 Platforms at Once"
 platform: facebook
 language: en-US
@@ -23,7 +23,7 @@ What I love about it:
 - Your credentials and content stay on your computer — there's no cloud service, no account, no tracking
 - Images auto-upload to each platform's hosting, so nothing breaks
 - It remembers where you published, so re-publishing updates existing posts instead of creating duplicates
-- You can use it from the terminal (`tdp publish my-article.md`) or the desktop app
+- You can use it from the terminal (`faxia publish my-article.md`) or the desktop app
 
 It runs entirely on your machine under the KylinLab.tech commercial license. If you write content across multiple platforms, this will save you hours every week.
 

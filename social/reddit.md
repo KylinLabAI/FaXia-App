@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "I made an open-source tool that publishes Markdown to 11 platforms at once — no cloud, fully local"
 platform: reddit
 language: en-US
@@ -37,9 +37,9 @@ So I built FaXia.
 
 ## How it works
 
-It's an Electron desktop app + a Node.js CLI (`tdp`), sharing the same publishing core.
+It's an Electron desktop app + a Node.js CLI (`faxia`), sharing the same publishing core.
 
-For platforms with public APIs (Medium, Reddit, GitHub Pages, LinkedIn, Facebook, X/Twitter), it uses their REST APIs directly. For platforms without APIs (Weibo, Toutiao) or where the API is unreliable (Zhihu), it uses Playwright to automate a real browser.
+For platforms with public APIs (Medium, Reddit, GitHub Pages, LinkedIn, Facebook), it uses their REST APIs directly. For platforms without APIs (Weibo, Toutiao) or where the API is unreliable (Zhihu), it uses Playwright to automate a real browser.
 
 Each platform adapter is an independent module. They all implement the same interface, so the concurrent scheduler doesn't care about implementation details. `Promise.allSettled` means one platform failing never blocks the rest.
 
@@ -47,7 +47,7 @@ Your credentials (API tokens, cookies) are stored in a local config file or envi
 
 ## What's next
 
-It's in alpha — all 11 platforms work, but the GUI is still being polished. Roadmap: scheduled publishing, cross-platform analytics dashboard, plugin system for custom adapters.
+It's released — 10 of the 11 platform adapters work (the X/Twitter adapter is still a placeholder). Roadmap: scheduled publishing, cross-platform analytics dashboard, plugin system for custom adapters.
 
 ---
 

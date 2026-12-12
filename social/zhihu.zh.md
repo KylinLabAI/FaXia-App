@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "为什么我写了一个能同时发11个平台的开源工具——发匣 FaXia 技术实现与思考"
 platform: zhihu
 language: zh-CN
@@ -37,7 +37,7 @@ author: "kylinlab.tech"
 - 格式转换器：Markdown → 各平台支持的格式（HTML、富文本等），针对每个平台的编辑器特性做适配
 
 **第二层：平台适配器（11 个独立模块）**
-- **API 型**（GitHub Pages、Medium、Reddit、X/Twitter、Facebook、LinkedIn）：直接用各平台的 REST API 发布
+- **API 型**（GitHub Pages、Medium、Reddit、Facebook、LinkedIn）：直接用各平台的 REST API 发布（X/Twitter 适配器为占位，待实现 OAuth 1.0a）
 - **API + Headless 混合型**（微信公众号、知乎、掘金）：以 API 为主，部分场景用 Playwright 兜底
 - **纯 Headless 型**（头条号、微博）：这两个平台没有公开的写入 API，用 Playwright 模拟真实浏览器操作
 
@@ -84,8 +84,8 @@ author: "kylinlab.tech"
 
 ## 总结
 
-发匣 FaXia 目前处于 alpha 阶段，11 个平台的核心发布都已跑通，桌面端可用但细节还在打磨。
+发匣 FaXia 已正式发布，11 个适配器中 10 个的核心发布已跑通（X/Twitter 仍为占位），桌面端可用但细节还在打磨。
 
-如果你也是需要多平台分发的内容创作者，试试看：[GitHub - KylinLabAI/发匣 FaXia-App](https://github.com/KylinLabAI/发匣 FaXia-App)。纯本地运行，按 KylinLab.tech 商业许可发布，不收集任何数据。
+如果你也是需要多平台分发的内容创作者，试试看：[GitHub - KylinLabAI/FaXia-App](https://github.com/KylinLabAI/FaXia-App)。纯本地运行，按 KylinLab.tech 商业许可发布，不收集任何数据。
 
 有什么需求或建议，欢迎提 Issue。如果觉得有用，也欢迎 Star 支持一下。

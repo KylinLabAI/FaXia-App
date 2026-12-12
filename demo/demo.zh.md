@@ -11,7 +11,7 @@
 ![应用概览](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-publish.png)
 
 - 统一界面管理所有内容发布需求
-- 六个主要标签页：发布、已发布、评论、设置、账户、关于（另有反馈按钮）
+- 六个主要标签页：写作（Compose）、博客库（Blogs）、评论、设置、账户、关于（另有反馈按钮）
 - 支持 GitHub Pages、微信公众号、知乎、掘金、头条号、微博、Reddit、X/Twitter、Medium、Facebook、LinkedIn
 
 ## 核心价值
@@ -66,7 +66,7 @@
 
 ![发布](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-publish.png)
 
-- 在**单文件**和**目录（多平台）**模式之间切换
+- 用**发布文件…**发布单个文件，或用**发布文件夹…** / **导入文件夹…**发布整个博客目录
 - 选择要发布的 Markdown 文件
 - 从清单中选择目标平台（Pages、头条、微信、知乎、掘金、微博等）
 - 自动上传图片并按平台替换 URL
@@ -79,7 +79,7 @@
 
 - 每个平台独立处理，显示“Working…”状态
 - 一个平台失败不影响其他平台
-- 先用**演练（Dry Run）**预览，再点击**发布中**执行
+- 先勾选**演练（不发公开帖）**预览，再点击**发布 → 确认发布**执行
 
 **发布结果**
 
@@ -150,8 +150,8 @@
 ![账户](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-account.png)
 
 - 查看集成、应用、设备与登录状态
-- **检查更新**
-- 使用 GitHub 或微信登录
+- 使用密码、GitHub 或微信登录
+- 关于标签页显示版本号和**检查更新**（应用内下载与安装）
 
 ---
 
@@ -204,7 +204,7 @@
 ### 约束
 
 - 平台 API 速率限制可能影响发布速度
-- 某些平台需要 Playwright 模式，需要安装 Chromium
+- 部分平台使用 Playwright 模式——桌面端已内置 Chromium（仅 CLI/源码环境需执行 `npx playwright install chromium`）
 - 微信 access_token 每 2 小时过期（工具自动刷新）
 - 平台 UI 变更可能需要更新适配器
 
@@ -241,7 +241,7 @@
 4. **配置凭证** — 进入设置标签页，配置各平台的凭证
 5. **准备内容** — 用 Markdown 格式编写文章
 6. **发布** — 选择文件并选择目标平台，点击发布
-7. **监控** — 在已发布标签页查看状态，在评论标签页查看反馈
+7. **监控** — 在博客库 → 已发布帖子子标签查看状态，在评论标签页查看反馈
 
 ---
 

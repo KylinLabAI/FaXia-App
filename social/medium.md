@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "Stop Copy-Pasting Your Articles Across Platforms — I Built a Tool That Does It for Free"
 platform: medium
 language: en-US
@@ -58,7 +58,7 @@ The concept is simple. The implementation is where things got interesting.
 
 FaXia supports 11 platforms. They break down into three categories:
 
-**API-first platforms** (straightforward): GitHub Pages uses Git pushes. Medium, Reddit, X/Twitter, Facebook, and LinkedIn use REST APIs. Each has its quirks — Medium requires a `contentLicense` field that their docs barely mention, LinkedIn's API rate limits are aggressive — but the basic model is the same.
+**API-first platforms** (straightforward): GitHub Pages uses Git pushes. Medium, Reddit, Facebook, and LinkedIn use REST APIs (the X/Twitter adapter is wired for OAuth 1.0a but is still a placeholder). Each has its quirks — Medium requires a `contentLicense` field that their docs barely mention, LinkedIn's API rate limits are aggressive — but the basic model is the same.
 
 **Hybrid platforms** (tricky): WeChat Official Account, Zhihu, and Juejin *have* APIs, but they're incomplete or unreliable. WeChat's access token expires every 2 hours. Zhihu's API doesn't expose image upload for all account types. Juejin's API is undocumented and changes without notice. For these, FaXia uses API as the primary path with Playwright browser automation as a fallback.
 
@@ -94,7 +94,7 @@ Building adapters for 11 separate platforms teaches you things:
 
 ## Where It's At
 
-FaXia is in **alpha**. All 11 platform adapters work. The CLI is stable. The desktop app is functional but still being polished (the credential setup flow in particular needs more guardrails and better error messages).
+FaXia is **released**. 10 of the 11 platform adapters work (the X/Twitter adapter is still a placeholder). The CLI is stable. The desktop app is functional but still being polished (the credential setup flow in particular needs more guardrails and better error messages).
 
 Coming next: scheduled publishing, a cross-platform analytics dashboard, and a plugin system so the community can contribute adapters for platforms I don't use.
 

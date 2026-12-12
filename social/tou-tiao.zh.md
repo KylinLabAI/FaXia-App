@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "写一次 Markdown，同时发 11 个平台：开源工具 发匣 FaXia 上手指南"
 platform: tou-tiao
 language: zh-CN
@@ -37,18 +37,18 @@ visibility: "公开"
 如果你习惯命令行，一行搞定：
 
 ```bash
-download the FaXia desktop installer (the CLI ships with it)
+npm install -g faxia
 ```
 
 ## 第一步：配置凭证
 
 装好后，先配好要发布平台的账号信息。
 
-**桌面端**：打开设置 → Credentials 标签页，为每个平台填写凭证。有的平台填 API Token，有的需要浏览器 Cookie（按页面提示操作就行）。
+**桌面端**：打开设置 → 平台（Platforms）子标签，为每个平台填写凭证。有的平台填 API Token，有的需要登录授权（按页面提示操作就行）。
 
-填完后点 Test Connection 测试一下，看到绿色对勾就说明配置成功了。
+填完后点 Test 测试一下，看到成功提示就说明配置成功了。
 
-**命令行**：编辑 `~/.blogassistant/config.json` 文件，然后运行 `tdp check` 检查。
+**命令行**：编辑平台数据目录下的 `config.json`（Windows `%APPDATA%/FaXia/config.json`，macOS `~/Library/Application Support/FaXia/config.json`），然后运行 `faxia check` 检查。
 
 > 小提示：知乎推荐启用 Playwright 模式，更稳定。需要先额外装一下：`npx playwright install chromium`
 
@@ -73,13 +73,13 @@ summary: "一句话摘要"
 
 ```bash
 # 发到所有已配置平台
-tdp publish 我的文章.md
+faxia publish 我的文章.md
 
 # 只发到知乎和掘金
-tdp publish 我的文章.md -p zhihu,juejin
+faxia publish 我的文章.md -p zhihu -p juejin
 
 # 先预演一下，确认没问题再真发
-tdp publish 我的文章.md --dry-run
+faxia publish 我的文章.md --dry-run
 ```
 
 桌面端：打开应用 → 拖文件进去 → 勾选平台 → 点发布。
@@ -98,7 +98,7 @@ tdp publish 我的文章.md --dry-run
 └── juejin.zh.md         # 掘金用这个
 ```
 
-然后直接发布整个目录：`tdp publish 文章目录/`。工具会自动匹配文件名到对应的平台。
+然后直接发布整个目录：`faxia publish-folder 文章目录/`。工具会自动匹配文件名到对应的平台。
 
 ## 踩坑提醒
 
@@ -109,10 +109,10 @@ tdp publish 我的文章.md --dry-run
 
 ## 总结
 
-发匣 FaXia 目前是 alpha 阶段（新功能还在加），但核心的 11 平台发布已经跑通。对需要多平台分发的内容创作者来说，能把每天"发文章"的时间从 1 小时压缩到 1 分钟。
+发匣 FaXia 已正式发布，核心发布在 11 个适配器中的 10 个上跑通（X/Twitter 适配器仍为占位）。对需要多平台分发的内容创作者来说，能把每天"发文章"的时间从 1 小时压缩到 1 分钟。
 
 纯本地运行、按 KylinLab.tech 商业许可发布、不收集任何数据——你的账号和文章始终在自己手里。
 
-去 GitHub 搜 **KylinLabAI/发匣 FaXia-App** 就能找到，觉得有用的话给个 Star 支持一下。
+去 GitHub 搜 **KylinLabAI/FaXia-App** 就能找到，觉得有用的话给个 Star 支持一下。
 
 有问题欢迎在评论区交流，我会尽量回复。

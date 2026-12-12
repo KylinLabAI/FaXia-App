@@ -1,4 +1,4 @@
-﻿# FaXia — User Manual
+﻿﻿# FaXia — User Manual
 
 [中文介绍](user_manual.zh.md)
 
@@ -27,7 +27,7 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
    - You will see: Installation wizard guiding you through setup
 
 3. Launch FaXia from your applications folder or start menu
-   - You will see: The main application window with nine tabs: Publish, Published, Comments, Compose, Blogs, Skills, Settings, Account, and About (plus a Feedback button)
+   - You will see: The main application window with six tabs: Compose, Blogs, Comments, Settings, Account, and About (plus a Feedback button)
 
 **Expected result:** FaXia is installed and running successfully
 
@@ -47,17 +47,17 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 **Steps:**
 
 1. Click on the Settings tab
-   - You will see: Settings page with sections for Credentials, AI Endpoint, App Data Directory, Log Level, and Blog Root Directory (draft root / blogs root / repo)
+   - You will see: Settings grouped into four sections: Platforms (platform credentials), Storage (App Data Directory, Blog Root Directory, Blog Repository), Advanced (Log Level), and AI (AI endpoint and Skills)
 
 ![Platform credentials](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-settings-3.png)
 
 2. For each platform you want to configure:
    - Click on the platform name
-   - Enter the required credentials (API tokens, app IDs, secrets, etc.)
+   - Enter the required credentials (API tokens, app IDs, secrets, etc.) — cookie/Playwright platforms (Zhihu, Juejin, Toutiao, Weibo, WeChat) use **Login** instead: log in once and the session is persisted
    - Click Save
 
-3. Click "Check Credentials" to verify all configured platforms are working
-   - You will see: Status indicators showing success or failure for each platform
+3. Click the **Test** button beside a configured platform to verify it
+   - You will see: A status indicator showing success or failure for that platform
 
 **Expected result:** All configured platforms show "Connected" status
 
@@ -78,22 +78,21 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 
 **Steps:**
 
-1. Click on the Publish tab
-   - You will see: Publish interface with mode selection and file upload
+1. Open the Blogs tab and switch to the Publish sub-tab
+   - You will see: The Publish sub-tab with **Publish file…**, **Publish folder…**, and **Import folder…** actions
 
 ![Publish](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-publish.png)
 
-2. Choose publish mode:
-   - Single Platform: Select one platform from the dropdown
-   - All Platforms: Publish to all configured platforms simultaneously
+2. Click "Publish file…" and choose your Markdown file
+   - For a whole blog folder use "Publish folder…" instead, or "Import folder…" to copy an external blog folder into the library first
 
-3. Click "Select File" and choose your Markdown file
-   - You will see: File selected with preview option
+3. Tick the target platforms in the checklist (Pages, Toutiao, WeChat, Zhihu, Juejin, Weibo, and more)
+   - You will see: Selected platforms ticked, with a "Published <date>" badge on platforms used before
 
-4. (Optional) Enable "Dry Run" to preview without actual publishing
+4. (Optional) Enable "Dry run (no public post)" to preview without actual publishing
    - You will see: Preview of the publishing process
 
-5. Click "Publish"
+5. Click "Publish", then "Confirm publish"
    - You will see: Progress indicators for each platform showing success or failure
 
 ![Publishing progress](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-publishing.png)
@@ -117,21 +116,17 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 
 **Steps:**
 
-1. Click on the Published tab
-   - You will see: List of all previously published articles
+1. Edit your updated Markdown file
+
+2. Open the Blogs tab and switch to the Publish sub-tab, then re-publish the same file ("Publish file…" or "Publish folder…")
+   - You will see: The platform checklist with "Published <date>" badges from the previous run (the Published Posts sub-tab lists all previously published articles)
 
 ![Published history](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-settings-4.png)
 
-2. Find the article you want to update and click "Update"
-   - You will see: Confirmation dialog with article details
-
-3. Select the updated Markdown file
-   - You will see: Preview of changes
-
-4. Click "Update" to republish
+3. FaXia updates the existing articles on platforms that support updates instead of creating duplicates
    - You will see: Progress indicators for each platform
 
-**Expected result:** Existing articles are updated on all platforms
+**Expected result:** Existing articles are updated on all platforms that support in-place updates
 
 **Troubleshooting:**
 
@@ -160,9 +155,13 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 
 **Expected result:** Comments are visible from one interface.
 
-> Replying to comments from inside FaXia is **not supported yet** — use the
-> link to reply on the platform itself. Status filters (new / replied /
-> resolved) are also not implemented; only platform filtering is available.
+> Replying is supported: **Collect comments** sweeps every published article
+> across all platforms in one step, then you can reply from the per-article
+> thread (**Load comments** + per-comment **Reply** box) or the quick
+> **Record reply** box. Replies are local-first — queued as `pending`, then
+> `sent` or `failed` with the platform's reason, and a failed reply keeps its
+> text for a retry. A platform without a comment thread falls back to
+> **Manage on platform**.
 
 **Troubleshooting:**
 
@@ -180,7 +179,7 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 **Steps:**
 
 1. Click on the Settings tab
-2. Click on "App Data Directory" section
+2. Open the Storage section and click "App Data Directory"
 3. Click "Browse" to select a folder for storing sessions, history, screenshots, and config
 4. Click "Save"
 
@@ -196,8 +195,8 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 **Steps:**
 
 1. Click on the Settings tab
-2. Click on "Blog Root Directory" section
-3. Set the root folder where your blog Markdown files are stored
+2. Open the Storage section and find "Blog Root Directory"
+3. Set the root folder where your blog Markdown files are stored (the git repository is derived from it, with local-only mode as an option)
 4. Click "Save"
 
 ![Blog root directory](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-settings-2.png)
@@ -214,9 +213,9 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 1. Click on the Account tab
    - You will see: Integration, app, device, and sign-in status
 
-2. Click "Check for updates" to look for a newer release
+2. Sign in with a password, GitHub, or WeChat to activate your license
 
-3. Sign in with GitHub or WeChat to activate your license
+3. Open the About tab and click "Check for updates" to look for a newer release (download progress and install are offered in-app when one is found)
 
 ![Account](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-account.png)
 

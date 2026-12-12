@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "FaXia: The Open-Source Tool That Publishes Your Markdown to 11 Platforms at Once"
 platform: linkedin
 language: en-US
@@ -38,7 +38,7 @@ Users choose their interface: a CLI (`faxia`) for scripting and CI integration, 
 
 ## What's Next
 
-FaXia is in alpha. Core publishing works across all 11 platforms. On the roadmap: scheduled publishing, cross-platform analytics, and a plugin system for custom adapters.
+FaXia is released. Core publishing works on 10 of the 11 platform adapters (the X/Twitter adapter is still a placeholder). On the roadmap: scheduled publishing, cross-platform analytics, and a plugin system for custom adapters.
 
 We're looking for early users and contributors — especially people who publish across both Chinese and English platforms and feel the distribution pain firsthand.
 

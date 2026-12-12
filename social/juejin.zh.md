@@ -187,13 +187,13 @@ my-article/
 
 ## 总结
 
-发匣 FaXia 目前 alpha 阶段，11 个平台的核心发布已跑通。整个项目约 8000 行 TypeScript，其中适配器代码占了一半（每个平台平均 ~350 行，头条和微博因为有 Playwright 逻辑稍多）。
+发匣 FaXia 已正式发布，11 个适配器中 10 个的核心发布已跑通（X/Twitter 仍为占位）。整个项目约 8000 行 TypeScript，其中适配器代码占了一半（每个平台平均 ~350 行，头条和微博因为有 Playwright 逻辑稍多）。
 
 对想做类似工具的同学，几点建议：
 - 适配器接口一定要统一，否则并发调度层没法写
 - Playwright 选择器一定要做多层降级，不然平台一更新就挂
 - 不要低估图片处理的复杂度——上传、格式转换、错误恢复，每个环节都要考虑
 
-GitHub：[KylinLabAI/发匣 FaXia-App](https://github.com/KylinLabAI/发匣 FaXia-App)，欢迎 Star、Issue 和 PR。
+GitHub：[KylinLabAI/FaXia-App](https://github.com/KylinLabAI/FaXia-App)，欢迎 Star、Issue 和 PR。
 
 后续计划：定时发布、数据看板、插件系统。敬请关注。

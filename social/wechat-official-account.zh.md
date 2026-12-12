@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: "发匣 FaXia：写一次，全网分发——11平台一键发布的效率工具"
 platform: wechat-official-account
 language: zh-CN
@@ -39,20 +39,20 @@ Markdown 里插入的本地图片，发匣 FaXia 会自动上传到对应平台�
 ### 命令行 + 桌面端，随意切换
 
 - **桌面端（Electron）**：可视化的平台选择、凭证管理、实时预览，拖文件点按钮就发
-- **CLI（`tdp`）**：支持脚本化、CI 集成，适合批量操作和自动化流程
+- **CLI（`faxia`）**：支持脚本化、CI 集成，适合批量操作和自动化流程
 
 两套界面共用一套发布引擎，选你顺手的用。
 
 ### Dry-Run：先演练，再上场
 
-`tdp check` 一键检查所有平台的凭证是否有效。`--dry-run` 把整个发布流程走一遍但一条都不发。提前排查问题，杜绝发一半、错一半的尴尬。
+`faxia check` 一键检查所有平台的凭证是否有效。`--dry-run` 把整个发布流程走一遍但一条都不发。提前排查问题，杜绝发一半、错一半的尴尬。
 
 ## 怎么开始？
 
-1. 下载对应系统的安装包，或直接 `download the FaXia desktop installer (the CLI ships with it)`
+1. 下载对应系统的安装包（CLI 随包提供），命令行用户也可直接 `npm install -g faxia`
 2. 配置平台凭证（桌面端有设置面板，支持 API Token / Cookie 两种方式）
 3. 写 Markdown 文章（可选 YAML frontmatter 填标题、标签）
-4. 一条命令发布：`tdp publish 文章.md`
+4. 一条命令发布：`faxia publish 文章.md`
 5. 查看每个平台返回的成功状态和直达链接
 
 ## 总结
@@ -63,4 +63,4 @@ Markdown 里插入的本地图片，发匣 FaXia 会自动上传到对应平台�
 
 如果你也在手动搬运文章到各个平台，试试 发匣 FaXia，把省下来的时间用来打磨下一篇文章。
 
-有问题？GitHub 搜 KylinLabAI/发匣 FaXia-App，欢迎提交 Issue 和反馈。
+有问题？GitHub 搜 KylinLabAI/FaXia-App，欢迎提交 Issue 和反馈。
