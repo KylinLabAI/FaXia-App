@@ -27,7 +27,7 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
    - You will see: Installation wizard guiding you through setup
 
 3. Launch FaXia from your applications folder or start menu
-   - You will see: The main application window with six tabs: Compose, Blogs, Comments, Settings, Account, and About (plus a Feedback button)
+   - You will see: The main application window with six tabs: Compose, Blogs, Comments, Settings, Account, and About (the Feedback button is in About)
 
 **Expected result:** FaXia is installed and running successfully
 
@@ -215,7 +215,7 @@ Welcome to FaXia. This manual guides you through every feature, organized by wha
 
 2. Sign in with a password, GitHub, or WeChat to activate your license
 
-3. Open the About tab and click "Check for updates" to look for a newer release (download progress and install are offered in-app when one is found)
+3. Open the About tab to click "Feedback" to send feedback, or "Check for updates" to look for a newer release (download progress and install are offered in-app when one is found)
 
 ![Account](https://gitee.com/KylinLab/FaXia-App/raw/master/user_manual/resources/faxia-account.png)
 

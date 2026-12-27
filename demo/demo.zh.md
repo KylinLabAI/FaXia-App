@@ -11,7 +11,7 @@
 ![应用概览](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-publish.png)
 
 - 统一界面管理所有内容发布需求
-- 六个主要标签页：写作（Compose）、博客库（Blogs）、评论、设置、账户、关于（另有反馈按钮）
+- 六个主要标签页：写作（Compose）、博客库（Blogs）、评论、设置、账户、关于（反馈按钮位于“关于”标签页）
 - 支持 GitHub Pages、微信公众号、知乎、掘金、头条号、微博、Reddit、X/Twitter、Medium、Facebook、LinkedIn
 
 ## 核心价值

@@ -11,7 +11,7 @@
 ![App Overview](https://gitee.com/KylinLab/FaXia-App/raw/master/demo/resources/faxia-publish.png)
 
 - Unified interface for managing all your content publishing needs
-- Six main tabs: Compose, Blogs, Comments, Settings, Account, and About (plus a Feedback button)
+- Six main tabs: Compose, Blogs, Comments, Settings, Account, and About (with the Feedback button in About)
 - Support for GitHub Pages, WeChat Official Account, Zhihu, Juejin, Toutiao, Weibo, Reddit, X/Twitter, Medium, Facebook, and LinkedIn
 
 ## Core Value
